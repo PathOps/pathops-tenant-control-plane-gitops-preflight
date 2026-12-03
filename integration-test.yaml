@@ -1,10 +1,10 @@
-# One integration-test run, written by PREPARE_PREFLIGHT_TESTS (tenant-control-plane-run-preflight-tests-m2qcp).
+# One integration-test run, written by PREPARE_PREFLIGHT_TESTS (tenant-control-plane-run-preflight-tests-6tdlf).
 apiVersion: batch/v1
 kind: Job
 metadata:
-  name: tenant-control-plane-run-preflight-tests-m2qcp
-  labels: {app.kubernetes.io/name: tenant-control-plane-tests, pathops.io/source-revision: "613c306c79cf"}
-  annotations: {pathops.io/source-commit: "613c306c79cf1c8c52c4b3e60ea09f744ff5317d", pathops.io/tests-digest: "sha256:529795257510edf4a93570f47c7cf63fad9f2be1fe6f9610e832a5afb16eecf8"}
+  name: tenant-control-plane-run-preflight-tests-6tdlf
+  labels: {app.kubernetes.io/name: tenant-control-plane-tests, pathops.io/source-revision: "05baf39b1104"}
+  annotations: {pathops.io/source-commit: "05baf39b1104afee7aa778f4218f278459f2d2d4", pathops.io/tests-digest: "sha256:5682171f4b47b06735b6d2d5bebaab60c17eb28be51a62535052d12588c36de5"}
 spec:
   backoffLimit: 0
   activeDeadlineSeconds: 300
